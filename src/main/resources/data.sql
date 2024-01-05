@@ -1,0 +1,1 @@
+insert into alarm (alarmId,alarmTime,alarmInfo) values  ('','','');

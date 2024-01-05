@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<assembly>
+    <id>assembly</id>
+    <formats>
+        <!-- 打包成tar.gz格式，如果需要打包成zip格式，填写zip -->
+        <format>tar.gz</format>
+    </formats>
+    <!-- 如果为true，打包出来的文件结构第一层为pom.xml里面定义的artifactId-version -->
+    <includeBaseDirectory>false</includeBaseDirectory>
+    <!--fileSets 可以设置文件被打包的具体配置。可以过滤哪些文件被打包-->
+    <fileSets>
+        <fileSet>
+            <!--资源目录-->
+            <directory>${basedir}/build/bin</directory>
+            <includes>
+                <!--过滤哪些文件被打包-->
+                <include>*.sh</include>
+                <include>*.bat</include>
+            </includes>
+            <!-- 输出到当前目录 -->
+            <outputDirectory>./bin</outputDirectory>
+            <!-- 所有文件权限为755 -->
+            <fileMode>0755</fileMode>
+        </fileSet>
+        <fileSet>
+            <!--资源目录-->
+            <directory>${basedir}/target/lib</directory>
+            <includes>
+                <!--过滤哪些文件被打包-->
+                <include>*.jar</include>
+            </includes>
+            <!-- 输出到当前目录 -->
+            <outputDirectory>./lib</outputDirectory>
+        </fileSet>
+    </fileSets>
+    <files>
+        <file>
+            <source>src/main/resources/application.properties</source>
+            <!--重命名文件-->
+            <destName>application.properties</destName>
+            <outputDirectory>./conf</outputDirectory>
+        </file>
+        <file>
+            <!--jar文件是直接从target目录下拷贝然后输出到当前包中的-->
+            <source>target/nms-alarm-adaptor-${version}.jar</source>
+            <destName>nms-alarm-adaptor.jar</destName>
+            <outputDirectory>./lib</outputDirectory>
+        </file>
+    </files>
+</assembly>

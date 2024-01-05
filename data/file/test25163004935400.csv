@@ -1,0 +1,5 @@
+﻿容器名称,容器IP地址,容器端口,Pod名称,Service名称,Service IP地址,Service 端口,节点IP地址,节点端口,使用的名字空间,所属集群,所属应用,所属团队,所属组织,班组ID,描述信息,创建时间,创建人,最后修改时间,修改人
+setContainer_name,setContainer_ip,4322,,,,,,,setCluster,setApplication_name,,,,setDescription,2024-01-03T16:33:48.587,setCreate_by,2024-01-03T16:33:48.588,setUpdate_by
+444,333,555,,,,,,,111,222,,,,777,2024-01-03T16:33:48.588,666,2024-01-03T16:33:48.588,888
+setContainer_name,setContainer_ip,4322,,,,,,,setCluster,setApplication_name,,,,setDescription,2024-01-03T16:33:48.587,setCreate_by,2024-01-03T16:33:48.588,setUpdate_by
+444,333,555,,,,,,,111,222,,,,777,2024-01-03T16:33:48.588,666,2024-01-03T16:33:48.588,888
